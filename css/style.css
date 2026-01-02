@@ -1,0 +1,48 @@
+body {
+  background-color: darkslategray;
+}
+#game {
+  margin: 0 auto;
+  padding: 20px;
+  width: 50vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: lightgray;
+  /* align-items: center; */
+}
+
+#stats,
+#controls,
+#text {
+  margin-top: 2px;
+  padding: 5px;
+  border: 3px solid black;
+}
+
+#healthText {
+  color: green;
+}
+#goldText {
+  color: rgb(181, 131, 6);
+}
+
+#controls,
+#stats {
+  display: flex;
+  justify-content: space-evenly;
+  font-size: 1.2rem;
+}
+button {
+  padding: 5px;
+  font-size: 1.2rem;
+}
+#monsterStats {
+  display: none;
+  background-color: red;
+}
+#text {
+  background-color: rgb(59, 59, 59);
+  color: whitesmoke;
+  font-size: 1.2rem;
+}
